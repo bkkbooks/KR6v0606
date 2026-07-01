@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6v0606/y/v1/juan/21
+seq: 21
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 慈航大師紀念集序佛法常在人間吾佛子之所共望而求其常在人間豈有他謬巧哉必也修持為佛弟子本分本於自身之信行而後發為內則佛教教育之熏陶外則社會文化慈善之淑世自利利他佛法乃得常住於世間此所以慈航老法師以教育文化慈善為復興佛教之三大要務被譽為此世不易之言也民國三十八年值國運艱困之會舉世危疑之際中國佛教之憂患可知矣慈老適於此時自星洲來台島闡揚正法利益當時雖居處靡常資用窘乏而於大陸僧青年之來台者攝受而教育之百折不回為教之心彌堅此慈老之不可及而大有造於台灣佛教者功德固不可量也四十三年初夏慈老逝世歲月不居竟二十八年矣哲人長往感懷奚如玄光慈觀修觀等親淑於慈老之門懷慈師之懿行擬編慈航大師紀念集以行世廣慈老之德行長昭而後來者知有所取法也慈老之德行可法而慈航大師紀念集之立意可嘉是為序
+  hash: sha256:a406641744d1b71f0d005e903a0b5a5fcbce0d706f31e161ef281b2f54b1a937
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: '', id: KR6v0606_Y_021-juan-start, juan_n: '021'}
+  - {type: 其他, offset: 0, content: 二一、《慈航大師紀念集》序, id: KR6v0606_Y_021-mulu-1, level: '1'}
+metadata:
+  title: 華雨集（五）
+  edition:
+    short: 'y'
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/Y/Y29/Y29n0029.xml
+    old_id: Y29n0029
+hash: sha256:c514bef9fe051a1579d50b50574746f0875bc3f5eb4cb5ef1d28153f20a7d4e7
