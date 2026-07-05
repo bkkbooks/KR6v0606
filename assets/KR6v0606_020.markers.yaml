@@ -19,9 +19,7 @@ markers:
   - {type: punctuation, offset: 32, content: ，, id: KR6v0606_Y_020-bkkpn7}
   - {type: line-break, offset: 33, content: '', id: KR6v0606_Y_020-0195a03, ed: 'Y', 'n': 0195a03}
   - {type: line-break, offset: 33, content: '', id: KR6v0606_Y_020-0195a03_dup2, ed: 'Y', 'n': 0195a03}
-  - {type: substitution, offset: 37, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 38, content: ，, id: KR6v0606_Y_020-bkkpn8}
-  - {type: substitution, offset: 42, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
   - {type: punctuation, offset: 43, content: ，, id: KR6v0606_Y_020-bkkpn9}
   - {type: punctuation, offset: 48, content: ；, id: KR6v0606_Y_020-bkkpn10}
   - {type: punctuation, offset: 55, content: 。, id: KR6v0606_Y_020-bkkpn11}
@@ -50,7 +48,6 @@ markers:
   - {type: punctuation, offset: 105, content: 。, id: KR6v0606_Y_020-bkkpn26}
   - {type: punctuation, offset: 110, content: ，, id: KR6v0606_Y_020-bkkpn27}
   - {type: punctuation, offset: 117, content: ；, id: KR6v0606_Y_020-bkkpn28}
-  - {type: substitution, offset: 118, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 122, content: ，, id: KR6v0606_Y_020-bkkpn29}
   - {type: punctuation, offset: 128, content: ，, id: KR6v0606_Y_020-bkkpn30}
   - {type: line-break, offset: 133, content: '', id: KR6v0606_Y_020-0195a07, ed: 'Y', 'n': 0195a07}
@@ -83,4 +80,4 @@ markers:
   - {type: xml-element, offset: 238, content: '', id: pY29p0195a0501_end, name: p, role: close, attrs: {'xml:id': pY29p0195a0501, style: 'text-indent:2em'}}
   - {type: old, offset: 238, content: '', id: KR6v0606_Y_020-0196a, 'n': 0196a, ed: 'Y', source_xml_id: Y29.0029.0196a.old}
   back: []
-hash: sha256:70f2db3ff556edde519c2f2d445b71b44bec84bcec0187cc44ff0e63b0c10880
+hash: sha256:ed1212d1c78f6cc0769311ad2ba12db7bae701e7fbc2fd30c4871b14712f5559

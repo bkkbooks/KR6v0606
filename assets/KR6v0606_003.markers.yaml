@@ -73,7 +73,6 @@ markers:
   - {type: punctuation, offset: 266, content: ，, id: KR6v0606_Y_003-bkkpn37}
   - {type: line-break, offset: 269, content: '', id: KR6v0606_Y_003-0082a02, ed: 'Y', 'n': 0082a02}
   - {type: line-break, offset: 269, content: '', id: KR6v0606_Y_003-0082a02_dup2, ed: 'Y', 'n': 0082a02}
-  - {type: substitution, offset: 274, original: 頹, replacement: 頽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4562}}
   - {type: punctuation, offset: 278, content: ！, id: KR6v0606_Y_003-bkkpn38}
   - {type: xml-element, offset: 278, content: '', id: pY29p0081a0801_end, name: p, role: close, attrs: {'xml:id': pY29p0081a0801, style: 'text-indent:2em'}}
   - {type: line-break, offset: 278, content: '', id: KR6v0606_Y_003-0082a03, ed: 'Y', 'n': 0082a03}
@@ -158,8 +157,6 @@ markers:
   - {type: line-break, offset: 598, content: '', id: KR6v0606_Y_003-0083a01_dup2, ed: 'Y', 'n': 0083a01}
   - {type: punctuation, offset: 603, content: 。, id: KR6v0606_Y_003-bkkpn90}
   - {type: punctuation, offset: 605, content: ，, id: KR6v0606_Y_003-bkkpn91}
-  - {type: substitution, offset: 611, original: 群, replacement: 群, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4365}}
-  - {type: substitution, offset: 612, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 616, content: （, id: KR6v0606_Y_003-bkkpn92}
   - {type: punctuation, offset: 618, content: ）, id: KR6v0606_Y_003-bkkpn93}
   - {type: punctuation, offset: 621, content: ；, id: KR6v0606_Y_003-bkkpn94}
@@ -208,7 +205,6 @@ markers:
   - {type: line-break, offset: 821, content: '', id: KR6v0606_Y_003-0083a09_dup2, ed: 'Y', 'n': 0083a09}
   - {type: punctuation, offset: 827, content: ，, id: KR6v0606_Y_003-bkkpn120}
   - {type: punctuation, offset: 836, content: 。, id: KR6v0606_Y_003-bkkpn121}
-  - {type: substitution, offset: 844, original: 產, replacement: 産, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4555}}
   - {type: punctuation, offset: 847, content: ，, id: KR6v0606_Y_003-bkkpn122}
   - {type: line-break, offset: 852, content: '', id: KR6v0606_Y_003-0083a10, ed: 'Y', 'n': 0083a10}
   - {type: line-break, offset: 853, content: '', id: KR6v0606_Y_003-0083a10_dup2, ed: 'Y', 'n': 0083a10}
@@ -235,7 +231,6 @@ markers:
   - {type: punctuation, offset: 955, content: —, id: KR6v0606_Y_003-bkkpn137}
   - {type: punctuation, offset: 958, content: ，, id: KR6v0606_Y_003-bkkpn138}
   - {type: punctuation, offset: 961, content: 。, id: KR6v0606_Y_003-bkkpn139}
-  - {type: substitution, offset: 965, original: 辯, replacement: 辨, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4109}}
   - {type: punctuation, offset: 968, content: ，, id: KR6v0606_Y_003-bkkpn140}
   - {type: old, offset: 974, content: '', id: KR6v0606_Y_003-0084a, 'n': 0084a, ed: 'Y', source_xml_id: Y29.0029.0084a.old}
   - {type: page-break, offset: 974, content: '', id: KR6v0606_Y_003-0084a_dup2, 'n': 0084a, ed: 'Y', source_xml_id: Y29.0029.0084a}
@@ -390,4 +385,4 @@ markers:
   - {type: xml-element, offset: 1536, content: '', id: pY29p0084a0301_end, name: p, role: close, attrs: {'xml:id': pY29p0084a0301, style: 'text-indent:2em'}}
   - {type: old, offset: 1536, content: '', id: KR6v0606_Y_003-0086a, 'n': 0086a, ed: 'Y', source_xml_id: Y29.0029.0086a.old}
   back: []
-hash: sha256:f6c36d2db7c771dcd891c60aee25e40c261afdea98b8523dd3e8bf80d3f56dee
+hash: sha256:9816b44bb038bee755db2f27d1953e7ac05801c2dccb38ab0dd82dca27cc7013
